@@ -1,6 +1,16 @@
 {
   "posts": [
     {
+      "filename": "bitcoin-backed-loans-crypto-collateral-lending-morpho-aave-2026.html",
+      "title": "Bitcoin-Backed Loans & Crypto Collateralized Lending in 2026–2027: Morpho vs. Aave vs. Institutional CeFi Rates, LTV Ratios & Liquidation Guide",
+      "description": "Complete 2026–2027 global guide to Bitcoin-backed loans and crypto collateralized borrowing. Compare Morpho ($9.77B TVL), Aave ($16.93B TVL), and institutional CeFi lenders, APR models, LTV liquidation math, and custody safeguards.",
+      "image_url": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=800&q=80",
+      "tag": "Bitcoin Credit & DeFi",
+      "date_display": "Dec 01, 2026",
+      "publish_date": "2026-12-01",
+      "publish_time": "22:00"
+    },
+    {
       "filename": "institutional-crypto-custody-mpc-wallets-hsm-2026.html",
       "title": "2026 Institutional Crypto Custody & MPC Wallets Guide: Multi-Party Computation vs HSM, Key Shard Rotation, Policy Engines, and Insurance Standards",
       "description": "Comprehensive institutional digital asset custody guide in 2026. Discover how Multi-Party Computation (MPC-CMP), threshold secret sharing, automated shard refreshing, and FIPS-certified HSM architectures eliminate single points of failure.",
